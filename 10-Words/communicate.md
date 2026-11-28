@@ -1,14 +1,14 @@
 ---
 answer: 通讯， 交际， 交流
-due: '2026-11-27'
-ease: 2.9
+due: '2027-07-04'
+ease: 3.05
 example: ''
-interval: 50
-last-review: '2026-10-08'
+interval: 218
+last-review: '2026-11-28'
 mastery: perfect
 meaning: 通讯， 交际， 交流； 连接， 相通； 传达， 传播； 传染 (v.)
 phonetic: /kə'mjunɪket/
-reviews: 3
+reviews: 4
 tags:
 - 英语
 - CET6

@@ -1,14 +1,14 @@
 ---
 answer: 指派， 委任
-due: '2026-11-27'
-ease: 2.65
+due: '2026-12-14'
+ease: 2.8
 example: ''
-interval: 4
-last-review: '2026-11-23'
+interval: 16
+last-review: '2026-11-28'
 mastery: perfect
 meaning: 指派， 委任； 标出； 把…定名为 (vt.)
 phonetic: /'dɛzɪɡnet/
-reviews: 1
+reviews: 2
 tags:
 - 英语
 - CET6

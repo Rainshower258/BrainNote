@@ -1,14 +1,14 @@
 ---
 answer: 文化， 文明
-due: '2026-11-27'
-ease: 2.8
+due: '2027-02-03'
+ease: 2.95
 example: ''
-interval: 16
-last-review: '2026-11-11'
+interval: 67
+last-review: '2026-11-28'
 mastery: perfect
 meaning: 文化， 文明； 教养； 培养； 培养菌 (n.)
 phonetic: /'kʌltʃɚ/
-reviews: 2
+reviews: 3
 tags:
 - 英语
 - CET6

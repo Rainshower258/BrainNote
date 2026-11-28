@@ -1,14 +1,14 @@
 ---
 answer: 大卡
-due: '2026-11-27'
+due: '2027-06-14'
 ease: 2.95
 example: ''
-interval: 67
-last-review: '2026-09-21'
-mastery: perfect
+interval: 198
+last-review: '2026-11-28'
+mastery: good
 meaning: 大卡； 卡 (n.)
 phonetic: /'kæləri/
-reviews: 3
+reviews: 4
 tags:
 - 英语
 - CET6

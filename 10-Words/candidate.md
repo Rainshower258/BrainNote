@@ -1,14 +1,14 @@
 ---
 answer: 候选人， 投考者， 申请求职者
-due: '2026-11-27'
-ease: 2.95
+due: '2027-09-20'
+ease: 3.1
 example: ''
-interval: 67
-last-review: '2026-09-21'
+interval: 296
+last-review: '2026-11-28'
 mastery: perfect
 meaning: 候选人， 投考者， 申请求职者 (n.)
 phonetic: /ˈkændɪˌdet, -dɪt/
-reviews: 3
+reviews: 4
 tags:
 - 英语
 - CET6

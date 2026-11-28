@@ -1,14 +1,14 @@
 ---
 answer: 争论， 辩论 (n&v.)
-due: '2026-11-27'
-ease: 2.75
+due: '2027-01-25'
+ease: 2.9
 example: ''
-interval: 14
-last-review: '2026-11-13'
-mastery: easy
+interval: 58
+last-review: '2026-11-28'
+mastery: perfect
 meaning: 争论， 辩论 (n&v.)
 phonetic: /dɪ'bet/
-reviews: 2
+reviews: 3
 tags:
 - 英语
 - CET6

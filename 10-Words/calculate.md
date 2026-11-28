@@ -1,14 +1,14 @@
 ---
 answer: 计算， 推算
-due: '2026-11-27'
-ease: 2.95
+due: '2027-09-20'
+ease: 3.1
 example: ''
-interval: 67
-last-review: '2026-09-21'
+interval: 296
+last-review: '2026-11-28'
 mastery: perfect
 meaning: 计算， 推算； 计划， 打算 (v.)
 phonetic: /'kælkjulet/
-reviews: 3
+reviews: 4
 tags:
 - 英语
 - CET6

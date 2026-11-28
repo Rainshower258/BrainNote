@@ -1,14 +1,14 @@
 ---
 answer: 自助餐馆， 自助食堂
-due: '2026-11-27'
-ease: 2.95
+due: '2027-08-12'
+ease: 3.05
 example: ''
-interval: 67
-last-review: '2026-09-21'
-mastery: perfect
+interval: 257
+last-review: '2026-11-28'
+mastery: easy
 meaning: 自助餐馆， 自助食堂 (n.)
 phonetic: /,kæfə'tɪrɪə/
-reviews: 3
+reviews: 4
 tags:
 - 英语
 - CET6

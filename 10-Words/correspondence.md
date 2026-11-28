@@ -1,14 +1,14 @@
 ---
 answer: 信件， 函件
-due: '2026-11-27'
-ease: 2.75
+due: '2027-03-03'
+ease: 2.9
 example: ''
-interval: 23
-last-review: '2026-11-04'
+interval: 95
+last-review: '2026-11-28'
 mastery: perfect
 meaning: 信件， 函件； 通信， 通信联系； 符合， 一致， 相似 (n.)
 phonetic: /,kɔrə'spɑndəns/
-reviews: 3
+reviews: 4
 tags:
 - 英语
 - CET6

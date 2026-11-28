@@ -1,14 +1,14 @@
 ---
 answer: 不管， 不顾
-due: '2026-11-27'
-ease: 2.65
+due: '2026-12-14'
+ease: 2.8
 example: ''
-interval: 4
-last-review: '2026-11-23'
+interval: 16
+last-review: '2026-11-28'
 mastery: perfect
 meaning: 不管， 不顾 (prep.)
 phonetic: /dɪ'spaɪt/
-reviews: 1
+reviews: 2
 tags:
 - 英语
 - CET6

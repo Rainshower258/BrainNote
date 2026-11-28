@@ -1,14 +1,14 @@
 ---
 answer: 习惯上的， 惯常的， 合乎习俗的
-due: '2026-11-28'
+due: '2027-01-12'
 ease: 2.8
 example: ''
-interval: 16
-last-review: '2026-11-12'
-mastery: perfect
+interval: 45
+last-review: '2026-11-28'
+mastery: good
 meaning: 习惯上的， 惯常的， 合乎习俗的 (adj.)
 phonetic: /'kʌstə'mɛri/
-reviews: 2
+reviews: 3
 tags:
 - 英语
 - CET6

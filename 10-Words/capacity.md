@@ -1,14 +1,14 @@
 ---
 answer: 容量
-due: '2026-11-27'
-ease: 2.95
+due: '2027-08-12'
+ease: 3.05
 example: ''
-interval: 67
-last-review: '2026-09-21'
-mastery: perfect
+interval: 257
+last-review: '2026-11-28'
+mastery: easy
 meaning: 容量； 能力； 能量； 才能； 身份， 地位 (n.)
 phonetic: /kə'pæsəti/
-reviews: 3
+reviews: 4
 tags:
 - 英语
 - CET6
