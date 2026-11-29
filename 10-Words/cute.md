@@ -1,14 +1,14 @@
 ---
 answer: 漂亮的， 娇小可爱的
-due: '2026-11-28'
-ease: 2.8
+due: '2027-02-04'
+ease: 2.95
 example: ''
-interval: 16
-last-review: '2026-11-12'
+interval: 67
+last-review: '2026-11-29'
 mastery: perfect
 meaning: 漂亮的， 娇小可爱的； 聪明伶俐的， 精明的 (adj.)
 phonetic: /kjʊt/
-reviews: 2
+reviews: 3
 tags:
 - 英语
 - CET6

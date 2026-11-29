@@ -1,14 +1,14 @@
 ---
 answer: 圆柱体， 圆筒
-due: '2026-11-28'
-ease: 2.8
+due: '2027-02-04'
+ease: 2.95
 example: ''
-interval: 16
-last-review: '2026-11-12'
+interval: 67
+last-review: '2026-11-29'
 mastery: perfect
 meaning: 圆柱体， 圆筒； 气缸， 泵体 (n.)
 phonetic: /'sɪlɪndɚ/
-reviews: 2
+reviews: 3
 tags:
 - 英语
 - CET6

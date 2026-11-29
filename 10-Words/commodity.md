@@ -1,14 +1,14 @@
 ---
 answer: 商品， 货物
-due: '2026-11-29'
-ease: 2.85
+due: '2027-07-01'
+ease: 3.0
 example: ''
-interval: 50
-last-review: '2026-10-10'
-mastery: easy
+interval: 214
+last-review: '2026-11-29'
+mastery: perfect
 meaning: 商品， 货物 (n.)
 phonetic: /kə'mɑdəti/
-reviews: 3
+reviews: 4
 tags:
 - 英语
 - CET6

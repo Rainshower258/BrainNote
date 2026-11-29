@@ -1,14 +1,14 @@
 ---
 answer: 十分小心的， 谨慎的
-due: '2026-11-29'
-ease: 2.95
+due: '2027-09-21'
+ease: 3.1
 example: ''
-interval: 67
-last-review: '2026-09-23'
+interval: 296
+last-review: '2026-11-29'
 mastery: perfect
 meaning: 十分小心的， 谨慎的 (adj.)
 phonetic: /'kɔʃəs/
-reviews: 3
+reviews: 4
 tags:
 - 英语
 - CET6
