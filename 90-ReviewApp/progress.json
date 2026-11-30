@@ -6,8 +6,8 @@
   "clozeProbabilityNewWord": 0.15,
   "cursor_index": 678,
   "cursor_note": "已引入的新词累计到第 678 个（下标 0-677 已用），下次从下标 678 开始取下 25 个",
-  "last_session_date": "2026-11-29",
-  "last_synced_date": "2026-11-29",
+  "last_session_date": "2026-11-30",
+  "last_synced_date": "2026-11-30",
   "history": [
     {
       "date": "2026-07-22",
@@ -2610,6 +2610,48 @@
       "cloze": {
         "attempted": 30,
         "correct": 29
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "new_words_count": 0,
+      "review_words_count": 30,
+      "review_word_ids": [
+        "cellar",
+        "decay",
+        "decent",
+        "decimal",
+        "decorate",
+        "decrease",
+        "decree",
+        "dedicate",
+        "deduce",
+        "deduct",
+        "default",
+        "defeat",
+        "defendant",
+        "defiance",
+        "detach",
+        "detail",
+        "detain",
+        "detect",
+        "detection",
+        "detective",
+        "deviate",
+        "device",
+        "devise",
+        "devote",
+        "diagnose",
+        "differentiate",
+        "diffuse",
+        "digest",
+        "dignity",
+        "dilemma"
+      ],
+      "synced": true,
+      "cloze": {
+        "attempted": 30,
+        "correct": 30
       }
     }
   ]

@@ -1,14 +1,14 @@
 ---
 answer: 装饰， 装潢， 修饰
-due: '2026-11-29'
-ease: 2.8
+due: '2027-02-05'
+ease: 2.95
 example: ''
-interval: 16
-last-review: '2026-11-13'
+interval: 67
+last-review: '2026-11-30'
 mastery: perfect
 meaning: 装饰， 装潢， 修饰 (vt.)
 phonetic: /'dɛkəret/
-reviews: 2
+reviews: 3
 tags:
 - 英语
 - CET6

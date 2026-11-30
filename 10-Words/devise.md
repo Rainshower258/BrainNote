@@ -1,14 +1,14 @@
 ---
 answer: 设计， 发明
-due: '2026-11-29'
-ease: 2.65
+due: '2026-12-16'
+ease: 2.8
 example: ''
-interval: 4
-last-review: '2026-11-25'
+interval: 16
+last-review: '2026-11-30'
 mastery: perfect
 meaning: 设计， 发明 (vt.)
 phonetic: /dɪ'vaɪz/
-reviews: 1
+reviews: 2
 tags:
 - 英语
 - CET6

@@ -1,14 +1,14 @@
 ---
 answer: 扩散， 弥漫
-due: '2026-11-29'
-ease: 2.65
+due: '2026-12-16'
+ease: 2.8
 example: ''
-interval: 4
-last-review: '2026-11-25'
+interval: 16
+last-review: '2026-11-30'
 mastery: perfect
 meaning: 扩散， 弥漫； 传播， 散布 (v.) / 冗长的， 漫无边际的； 四散的， 弥漫的 (adj.)
 phonetic: /dɪ'fjus/
-reviews: 1
+reviews: 2
 tags:
 - 英语
 - CET6

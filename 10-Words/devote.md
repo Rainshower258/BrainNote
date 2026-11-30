@@ -1,14 +1,14 @@
 ---
 answer: 将…奉献给， 把…专用
-due: '2026-11-29'
-ease: 2.65
+due: '2026-12-16'
+ease: 2.8
 example: ''
-interval: 4
-last-review: '2026-11-25'
+interval: 16
+last-review: '2026-11-30'
 mastery: perfect
 meaning: 将…奉献给， 把…专用 (vt.)
 phonetic: /dɪ'vot/
-reviews: 1
+reviews: 2
 tags:
 - 英语
 - CET6

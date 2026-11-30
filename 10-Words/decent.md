@@ -1,14 +1,14 @@
 ---
 answer: 像样的， 过得去的， 体面的
-due: '2026-11-29'
-ease: 2.8
+due: '2027-02-05'
+ease: 2.95
 example: ''
-interval: 16
-last-review: '2026-11-13'
+interval: 67
+last-review: '2026-11-30'
 mastery: perfect
 meaning: 像样的， 过得去的， 体面的； 宽厚的， 大方的； 正派的； 合乎礼仪的， 得体的 (adj.)
 phonetic: /'disnt/
-reviews: 2
+reviews: 3
 tags:
 - 英语
 - CET6
