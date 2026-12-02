@@ -121,8 +121,10 @@ def main():
             post["due"] = new_due.isoformat()
             post["reviews"] = new_reviews
             post["last-review"] = ref_date.isoformat()
+            # Serialize before opening the note, so a serialization error cannot truncate it.
+            content = frontmatter.dumps(post)
             with open(full, "w", encoding="utf-8") as f:
-                frontmatter.dump(post, f)
+                f.write(content)
 
         if was_new:
             new_count += 1
