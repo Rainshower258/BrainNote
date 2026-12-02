@@ -1,14 +1,14 @@
 ---
 answer: 给…下定义， 限定
-due: '2026-11-30'
-ease: 2.8
+due: '2027-01-29'
+ease: 2.9
 example: ''
-interval: 16
-last-review: '2026-11-14'
-mastery: perfect
+interval: 58
+last-review: '2026-12-02'
+mastery: easy
 meaning: 给…下定义， 限定 (vt.)
 phonetic: /dɪ'faɪn/
-reviews: 2
+reviews: 3
 tags:
 - 英语
 - CET6

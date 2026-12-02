@@ -1,14 +1,14 @@
 ---
 answer: 稀释的， 冲淡的
-due: '2026-12-01'
-ease: 2.65
+due: '2026-12-18'
+ease: 2.8
 example: ''
-interval: 4
-last-review: '2026-11-27'
+interval: 16
+last-review: '2026-12-02'
 mastery: perfect
 meaning: 稀释的， 冲淡的 (adj.) / 稀释，冲淡 (vt.)
 phonetic: /daɪ'l(j)ut/
-reviews: 1
+reviews: 2
 tags:
 - 英语
 - CET6

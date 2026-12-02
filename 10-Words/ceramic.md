@@ -1,14 +1,14 @@
 ---
 answer: 陶器的
-due: '2026-11-30'
-ease: 2.95
+due: '2027-09-24'
+ease: 3.1
 example: ''
-interval: 67
-last-review: '2026-09-24'
+interval: 296
+last-review: '2026-12-02'
 mastery: perfect
 meaning: 陶器的 (adj.) / 陶瓷器 (n.)
 phonetic: /sə'ræmɪk/
-reviews: 3
+reviews: 4
 tags:
 - 英语
 - CET6

@@ -1,14 +1,14 @@
 ---
 answer: 看出， 察觉出
-due: '2026-11-30'
-ease: 2.6
+due: '2026-12-14'
+ease: 2.75
 example: ''
-interval: 3
-last-review: '2026-11-27'
-mastery: easy
+interval: 12
+last-review: '2026-12-02'
+mastery: perfect
 meaning: 看出， 察觉出； 识别， 认出 (vt.)
 phonetic: /dɪ'sɝn/
-reviews: 1
+reviews: 2
 tags:
 - 英语
 - CET6

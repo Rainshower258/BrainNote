@@ -2983,5 +2983,75 @@
     "sentence_en": "The heavy rain caused a serious disaster in the small village last week.",
     "sentence_zh": "上周的大雨在这个小村庄引发了一场严重的灾难。",
     "source": "deepseek"
+  },
+  "discreet": {
+    "sentence_en": "You should be discreet when you discuss private matters with your colleagues.",
+    "sentence_zh": "当你与同事讨论私事时，你应该谨慎一些。",
+    "source": "deepseek"
+  },
+  "disgust": {
+    "sentence_en": "She could not hide her disgust when she saw the dirty kitchen.",
+    "sentence_zh": "当她看到脏乱的厨房时，无法掩饰自己的厌恶。",
+    "source": "deepseek"
+  },
+  "disintegration": {
+    "sentence_en": "The war led to the disintegration of the old empire within a few years.",
+    "sentence_zh": "战争导致这个古老帝国在几年内瓦解。",
+    "source": "deepseek"
+  },
+  "disguise": {
+    "sentence_en": "She can disguise her voice to sound like a man.",
+    "sentence_zh": "她能够伪装自己的声音，听起来像男人。",
+    "source": "deepseek"
+  },
+  "dismiss": {
+    "sentence_en": "The manager may dismiss the idea without listening to our explanation.",
+    "sentence_zh": "经理可能会不听我们的解释就否定这个想法。",
+    "source": "deepseek"
+  },
+  "disorder": {
+    "sentence_en": "The sudden power failure left the whole office in complete disorder.",
+    "sentence_zh": "突然的停电使整个办公室陷入了彻底的混乱。",
+    "source": "deepseek"
+  },
+  "dismantle": {
+    "sentence_en": "The workers must dismantle the old machine carefully before the new one arrives.",
+    "sentence_zh": "工人们必须在新机器到达前小心地拆卸这台旧机器。",
+    "source": "deepseek"
+  },
+  "discrete": {
+    "sentence_en": "The two problems are discrete, so we should solve them separately.",
+    "sentence_zh": "这两个问题是互不相关的，因此我们应该分别解决它们。",
+    "source": "deepseek"
+  },
+  "disease": {
+    "sentence_en": "Regular exercise and a balanced diet can help prevent disease and improve overall health.",
+    "sentence_zh": "规律锻炼和均衡饮食有助于预防疾病并改善整体健康。",
+    "source": "deepseek"
+  },
+  "discriminate": {
+    "sentence_en": "We should teach children to discriminate between right and wrong from an early age.",
+    "sentence_zh": "我们应该从小教育孩子辨别是非。",
+    "source": "deepseek"
+  },
+  "discount": {
+    "sentence_en": "The store offers a discount on all winter clothing, but the quality is not always perfect.",
+    "sentence_zh": "这家商店对所有冬装都提供折扣，但质量并不总是完美的。",
+    "source": "deepseek"
+  },
+  "disclose": {
+    "sentence_en": "The company must disclose all relevant information to the public before the end of this month.",
+    "sentence_zh": "公司必须在本月底前向公众披露所有相关信息。",
+    "source": "deepseek"
+  },
+  "dismay": {
+    "sentence_en": "The unexpected failure can dismay even the most confident students.",
+    "sentence_zh": "意外的失败甚至会让最自信的学生感到气馁。",
+    "source": "deepseek"
+  },
+  "discrepancy": {
+    "sentence_en": "There is a big discrepancy between the two reports about the accident.",
+    "sentence_zh": "关于这起事故的两份报告之间存在很大的不一致。",
+    "source": "deepseek"
   }
 }
