@@ -1,14 +1,14 @@
 ---
 answer: 人名地址录
-due: '2026-12-01'
-ease: 2.65
+due: '2026-12-19'
+ease: 2.8
 example: ''
-interval: 4
-last-review: '2026-11-27'
+interval: 16
+last-review: '2026-12-03'
 mastery: perfect
 meaning: 人名地址录； 工商行名录； 号码簿 (n.)
 phonetic: /dəˈrɛktəri; (also) daɪˈrɛktəri/
-reviews: 1
+reviews: 2
 tags:
 - 英语
 - CET6

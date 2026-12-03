@@ -1,14 +1,14 @@
 ---
 answer: 假扮，化装，伪装
-due: '2026-07-08'
-ease: 2.5
+due: '2026-12-07'
+ease: 2.65
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 4
+last-review: '2026-12-03'
+mastery: perfect
 meaning: 假扮，化装，伪装；掩盖，掩饰 (vt.) / 用来伪装的东西； 伪装， 掩饰 (n.)
 phonetic: /dɪs'ɡaɪz/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6

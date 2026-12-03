@@ -1,14 +1,14 @@
 ---
 answer: 后裔， 后代
-due: '2026-12-02'
-ease: 2.8
+due: '2027-01-30'
+ease: 2.9
 example: ''
-interval: 16
-last-review: '2026-11-16'
-mastery: perfect
+interval: 58
+last-review: '2026-12-03'
+mastery: easy
 meaning: 后裔， 后代 (n.)
 phonetic: /dɪ'sɛndənt/
-reviews: 2
+reviews: 3
 tags:
 - 英语
 - CET6

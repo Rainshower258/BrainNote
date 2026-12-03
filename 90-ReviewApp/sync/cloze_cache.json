@@ -3053,5 +3053,130 @@
     "sentence_en": "There is a big discrepancy between the two reports about the accident.",
     "sentence_zh": "关于这起事故的两份报告之间存在很大的不一致。",
     "source": "deepseek"
+  },
+  "diversion": {
+    "sentence_en": "Because of the road work, drivers had to follow a diversion through the nearby village.",
+    "sentence_zh": "由于道路施工，司机们不得不沿着穿过附近村庄的临时绕行路行驶。",
+    "source": "deepseek"
+  },
+  "division": {
+    "sentence_en": "The company plans to create a new division to handle international sales next year.",
+    "sentence_zh": "公司计划明年成立一个新的部门来处理国际销售业务。",
+    "source": "deepseek"
+  },
+  "divorce": {
+    "sentence_en": "Couples should seek professional help before they decide to divorce.",
+    "sentence_zh": "夫妻双方在决定离婚之前应当寻求专业帮助。",
+    "source": "deepseek"
+  },
+  "distinct": {
+    "sentence_en": "Each region in this country has a distinct culture and history.",
+    "sentence_zh": "这个国家的每个地区都有独特的文化和历史。",
+    "source": "deepseek"
+  },
+  "dispatch": {
+    "sentence_en": "The manager decided to dispatch a team to handle the urgent problem.",
+    "sentence_zh": "经理决定派遣一个团队去处理这个紧急问题。",
+    "source": "deepseek"
+  },
+  "dispose": {
+    "sentence_en": "You must dispose of the old files properly before you leave the office.",
+    "sentence_zh": "你必须在离开办公室前妥善处理这些旧文件。",
+    "source": "deepseek"
+  },
+  "disturbance": {
+    "sentence_en": "The sudden disturbance in the quiet classroom made all the students look up from their books.",
+    "sentence_zh": "安静的教室里突然传来的骚动让所有学生都从书本上抬起了头。",
+    "source": "deepseek"
+  },
+  "distribution": {
+    "sentence_en": "The fair distribution of resources is a major concern for the local government.",
+    "sentence_zh": "资源的公平分配是当地政府关注的一个主要问题。",
+    "source": "deepseek"
+  },
+  "disposable": {
+    "sentence_en": "Many people now prefer disposable products because they are cheap and convenient to use.",
+    "sentence_zh": "现在许多人更喜欢一次性产品，因为它们便宜且使用方便。",
+    "source": "deepseek"
+  },
+  "distill": {
+    "sentence_en": "Scientists can distill fresh water from seawater by using a simple heating process.",
+    "sentence_zh": "科学家们可以通过简单的加热过程从海水中蒸馏出淡水。",
+    "source": "deepseek"
+  },
+  "displace": {
+    "sentence_en": "New technologies can displace many traditional jobs in the near future.",
+    "sentence_zh": "新技术在不久的将来可能会取代许多传统工作岗位。",
+    "source": "deepseek"
+  },
+  "distract": {
+    "sentence_en": "Loud noises can distract students from their studies during important exams.",
+    "sentence_zh": "嘈杂的噪音会在重要考试期间让学生分心。",
+    "source": "deepseek"
+  },
+  "disrupt": {
+    "sentence_en": "Heavy snow can disrupt traffic and cause long delays for commuters.",
+    "sentence_zh": "大雪会扰乱交通，给通勤者造成长时间的延误。",
+    "source": "deepseek"
+  },
+  "disposition": {
+    "sentence_en": "Her cheerful disposition makes it easy for her to make new friends.",
+    "sentence_zh": "她开朗的性格使她很容易结交新朋友。",
+    "source": "deepseek"
+  },
+  "display": {
+    "sentence_en": "The museum will display these rare paintings for two weeks.",
+    "sentence_zh": "博物馆将展出这些珍贵的画作两周。",
+    "source": "deepseek"
+  },
+  "distort": {
+    "sentence_en": "People should not distort the facts just to protect their own interests.",
+    "sentence_zh": "人们不应该为了保护自己的利益而歪曲事实。",
+    "source": "deepseek"
+  },
+  "dizzy": {
+    "sentence_en": "The hot weather can make people feel dizzy after a long walk in the sun.",
+    "sentence_zh": "炎热的天气会让人在太阳下走很久后感到头晕目眩。",
+    "source": "deepseek"
+  },
+  "divert": {
+    "sentence_en": "The heavy traffic forced the driver to divert to a quieter road.",
+    "sentence_zh": "拥挤的交通迫使司机改道到一条更安静的路上。",
+    "source": "deepseek"
+  },
+  "distinguish": {
+    "sentence_en": "It is important to distinguish between facts and personal opinions when you read the news.",
+    "sentence_zh": "当你阅读新闻时，区分事实与个人观点是很重要的。",
+    "source": "deepseek"
+  },
+  "disregard": {
+    "sentence_en": "We should not disregard the importance of regular physical exercise.",
+    "sentence_zh": "我们不应该忽视定期体育锻炼的重要性。",
+    "source": "deepseek"
+  },
+  "diverse": {
+    "sentence_en": "Our university attracts students from diverse cultural backgrounds every year.",
+    "sentence_zh": "我们大学每年都吸引来自不同文化背景的学生。",
+    "source": "deepseek"
+  },
+  "divine": {
+    "sentence_en": "She believes that the beauty of nature is a divine gift to all of us.",
+    "sentence_zh": "她相信大自然的美是赐予我们所有人的神圣礼物。",
+    "source": "deepseek"
+  },
+  "disposal": {
+    "sentence_en": "The safe disposal of hospital waste is a serious issue that requires immediate attention.",
+    "sentence_zh": "医院废物的安全处理是一个需要立即关注的严重问题。",
+    "source": "deepseek"
+  },
+  "disperse": {
+    "sentence_en": "The wind can disperse the clouds and bring back the sunshine.",
+    "sentence_zh": "风能驱散云层，让阳光重新照耀。",
+    "source": "deepseek"
+  },
+  "dissipate": {
+    "sentence_en": "The morning fog will gradually dissipate as the sun rises higher in the sky.",
+    "sentence_zh": "随着太阳在天空中升得更高，晨雾将逐渐消散。",
+    "source": "deepseek"
   }
 }

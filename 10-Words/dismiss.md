@@ -1,14 +1,14 @@
 ---
 answer: 不再考虑
-due: '2026-07-08'
-ease: 2.5
+due: '2026-12-07'
+ease: 2.65
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 4
+last-review: '2026-12-03'
+mastery: perfect
 meaning: 不再考虑； 解雇， 解散； 驳回 (vt.)
 phonetic: /dɪs'mɪs/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6

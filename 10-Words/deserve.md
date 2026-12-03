@@ -1,14 +1,14 @@
 ---
 answer: 应受， 值得
-due: '2026-12-02'
-ease: 2.8
+due: '2027-02-08'
+ease: 2.95
 example: ''
-interval: 16
-last-review: '2026-11-16'
+interval: 67
+last-review: '2026-12-03'
 mastery: perfect
 meaning: 应受， 值得 (vt.)
 phonetic: /dɪ'zɝv/
-reviews: 2
+reviews: 3
 tags:
 - 英语
 - CET6

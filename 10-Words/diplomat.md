@@ -1,14 +1,14 @@
 ---
 answer: 外交官， 外交家
-due: '2026-12-01'
-ease: 2.65
+due: '2026-12-19'
+ease: 2.8
 example: ''
-interval: 4
-last-review: '2026-11-27'
+interval: 16
+last-review: '2026-12-03'
 mastery: perfect
 meaning: 外交官， 外交家； 有交际手腕的人， 圆滑的人 (n.)
 phonetic: /'dɪpləmæt/
-reviews: 1
+reviews: 2
 tags:
 - 英语
 - CET6

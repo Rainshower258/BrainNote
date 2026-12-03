@@ -1,14 +1,14 @@
 ---
 answer: 顾问
-due: '2026-12-02'
-ease: 2.75
+due: '2027-03-29'
+ease: 2.9
 example: ''
-interval: 28
-last-review: '2026-11-04'
-mastery: easy
+interval: 116
+last-review: '2026-12-03'
+mastery: perfect
 meaning: 顾问； 顾问服务公司 (n.)
 phonetic: /kən'sʌltənsi/
-reviews: 3
+reviews: 4
 tags:
 - 英语
 - CET6

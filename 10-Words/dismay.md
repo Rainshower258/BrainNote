@@ -1,14 +1,14 @@
 ---
 answer: 失望，气馁
-due: '2026-07-08'
-ease: 2.5
+due: '2026-12-07'
+ease: 2.65
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 4
+last-review: '2026-12-03'
+mastery: perfect
 meaning: 失望，气馁；惊恐 (n.) / 使失望， 使气馁； 使惊恐 (vt.)
 phonetic: /dɪs'me/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6

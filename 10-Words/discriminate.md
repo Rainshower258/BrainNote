@@ -1,14 +1,14 @@
 ---
 answer: 区别， 辨别
-due: '2026-07-08'
-ease: 2.5
+due: '2026-12-07'
+ease: 2.65
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 4
+last-review: '2026-12-03'
+mastery: perfect
 meaning: 区别， 辨别； 有差别地对待， 歧视 (vi.)
 phonetic: /dɪ'skrɪmɪnet/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6

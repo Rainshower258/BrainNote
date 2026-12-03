@@ -1,14 +1,14 @@
 ---
 answer: 丢弃， 抛弃， 遗弃
-due: '2026-12-01'
-ease: 2.65
+due: '2026-12-17'
+ease: 2.75
 example: ''
-interval: 4
-last-review: '2026-11-27'
-mastery: perfect
+interval: 14
+last-review: '2026-12-03'
+mastery: easy
 meaning: 丢弃， 抛弃， 遗弃 (vt.)
 phonetic: /dɪsˈkɑːrd/
-reviews: 1
+reviews: 2
 tags:
 - 英语
 - CET6

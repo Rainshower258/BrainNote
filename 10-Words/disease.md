@@ -1,14 +1,14 @@
 ---
 answer: 病， 疾病
-due: '2026-07-08'
-ease: 2.5
+due: '2026-12-07'
+ease: 2.65
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 4
+last-review: '2026-12-03'
+mastery: perfect
 meaning: 病， 疾病； 不健全， 弊端 (n.)
 phonetic: /dɪ'ziz/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6
