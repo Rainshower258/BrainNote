@@ -1,14 +1,14 @@
 ---
 answer: 派遣，调遣，发送
-due: '2026-07-08'
-ease: 2.5
+due: '2026-12-11'
+ease: 2.65
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 4
+last-review: '2026-12-07'
+mastery: perfect
 meaning: 派遣，调遣，发送 (vt.) / 急件， 快信； 新闻报道； 派遣， 调遣 (n.)
 phonetic: /dɪ'spætʃ/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6

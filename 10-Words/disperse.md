@@ -1,14 +1,14 @@
 ---
 answer: 分散， 赶散
-due: '2026-07-08'
-ease: 2.5
+due: '2026-12-11'
+ease: 2.65
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 4
+last-review: '2026-12-07'
+mastery: perfect
 meaning: 分散， 赶散； 消散， 驱散 (vi.) / 使分散，散开；使消散，消失 (vt.)
 phonetic: /dɪ'spɝs/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6

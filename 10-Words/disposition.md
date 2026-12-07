@@ -1,14 +1,14 @@
 ---
 answer: 性情， 性格
-due: '2026-07-08'
+due: '2026-12-09'
 ease: 2.5
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 2
+last-review: '2026-12-07'
+mastery: good
 meaning: 性情， 性格； 意向， 倾向； 排列， 部署 (n.)
 phonetic: /'dɪspə'zɪʃən/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6

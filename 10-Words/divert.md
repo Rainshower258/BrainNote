@@ -1,14 +1,14 @@
 ---
 answer: 使转向， 使改道
-due: '2026-07-09'
-ease: 2.5
+due: '2026-12-11'
+ease: 2.65
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 4
+last-review: '2026-12-07'
+mastery: perfect
 meaning: 使转向， 使改道； 转移， 转移…的注意力； 使娱乐， 使消遣 (vt.)
 phonetic: /dɪˈvɚt/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6

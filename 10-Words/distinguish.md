@@ -1,14 +1,14 @@
 ---
 answer: 区别， 辨别， 识别
-due: '2026-07-09'
-ease: 2.5
+due: '2026-12-11'
+ease: 2.65
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 4
+last-review: '2026-12-07'
+mastery: perfect
 meaning: 区别， 辨别， 识别； 使杰出； 使著名 (vt.)
 phonetic: /dɪ'stɪŋɡwɪʃ/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6

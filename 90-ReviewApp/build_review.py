@@ -122,7 +122,7 @@ def is_new(w):
     return w["mastery"] == "new" or w["reviews"] == 0
 
 
-def compute_daily(words, today, cursor, new_per_day, daily_max=DEFAULT_DAILY_MAX):
+def compute_daily(words, today, cursor, new_per_day, daily_max=DEFAULT_DAILY_MAX, scheduled_review=True):
     """返回 (review_words, new_words)。
     review = 学过的且 due<=今天，按 due 升序（最过期的优先）；
     new = 从全字母序列表的 S-位置 cursor 起，取接下来的 new_per_day 个"新词"
@@ -134,7 +134,7 @@ def compute_daily(words, today, cursor, new_per_day, daily_max=DEFAULT_DAILY_MAX
       - 复习词数 < daily_max：复习词全部保留，新词数 = min(new_per_day, daily_max - 复习词数)。
     """
     review = []
-    for w in words:
+    for w in words if scheduled_review else ():
         if w["reviews"] > 0 and w["due"]:
             try:
                 if date.fromisoformat(w["due"]) <= today:
@@ -147,6 +147,8 @@ def compute_daily(words, today, cursor, new_per_day, daily_max=DEFAULT_DAILY_MAX
         return review[:daily_max], []
 
     take_new = min(new_per_day, daily_max - len(review))
+    if take_new <= 0:
+        return review, []
     new_words = []
     for s_pos, w in enumerate(sorted(words, key=lambda x: x["word"].lower())):
         if s_pos < cursor:
@@ -496,15 +498,20 @@ def main():
     new_per_day = args.new_per_day if args.new_per_day is not None else int(progress.get("new_words_per_day", 25))
     daily_max = args.daily_max if args.daily_max is not None else int(progress.get("dailyMaxWords", DEFAULT_DAILY_MAX))
     cloze_prob = float(progress.get("clozeProbabilityNewWord", DEFAULT_CLOZE_PROB_NEW))
+    scheduled_review = progress.get("scheduled_review_enabled", True)
 
     # —— 词库 ——
     words = load_words()
-    review, new_words = compute_daily(words, today, cursor, new_per_day, daily_max)
+    review, new_words = compute_daily(
+        words, today, cursor, new_per_day, daily_max, scheduled_review=scheduled_review
+    )
     day_words = review + new_words
     if not args.no_shuffle:
         random.shuffle(day_words)
 
-    if not new_words and len(review) >= daily_max:
+    if not scheduled_review:
+        print("[build] 已暂停到期词自动复习，本批只选新词")
+    elif not new_words and len(review) >= daily_max:
         print(f"[build] 复习词已达上限 {daily_max}，今天不引入新词（纯复习日）")
     print(f"[build] 日期={today}  游标={cursor}  上限={daily_max}  新词={len(new_words)}  复习={len(review)}  合计={len(day_words)}")
     print(f"[build] 新词范围: {new_words[0]['word'] if new_words else '-'} ~ {new_words[-1]['word'] if new_words else '-'}")

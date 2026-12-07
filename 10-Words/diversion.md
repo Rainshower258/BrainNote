@@ -1,14 +1,14 @@
 ---
 answer: 转移， 转向
-due: '2026-07-09'
-ease: 2.5
+due: '2026-12-11'
+ease: 2.65
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 4
+last-review: '2026-12-07'
+mastery: perfect
 meaning: 转移， 转向； 消遣， 娱乐； 临时绕行路 (n.)
 phonetic: /dəˈvɝʒən; dəˈvɝʃən; daɪˈvɝʒən; daɪˈvɝʃən/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6

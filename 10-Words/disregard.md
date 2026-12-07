@@ -1,14 +1,14 @@
 ---
 answer: 不理会，漠视
-due: '2026-07-08'
-ease: 2.5
+due: '2026-12-10'
+ease: 2.6
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 3
+last-review: '2026-12-07'
+mastery: easy
 meaning: 不理会，漠视 (vt.) / 忽视， 漠视 (n.)
 phonetic: /,dɪsrɪ'ɡɑrd/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6

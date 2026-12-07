@@ -1,14 +1,14 @@
 ---
 answer: '[''dIkteIt]'
-due: '2026-12-04'
-ease: 2.6
+due: '2026-12-30'
+ease: 2.75
 example: ''
-interval: 6
-last-review: '2026-11-28'
-mastery: easy
+interval: 23
+last-review: '2026-12-07'
+mastery: perfect
 meaning: '[''dIkteIt] (v.) / 口授； 命令， 规定， 要求 (n.)'
 phonetic: /'dɪktet/
-reviews: 2
+reviews: 3
 tags:
 - 英语
 - CET6

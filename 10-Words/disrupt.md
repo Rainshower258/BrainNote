@@ -1,14 +1,14 @@
 ---
 answer: 使中断
-due: '2026-07-09'
-ease: 2.5
+due: '2026-12-11'
+ease: 2.65
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 4
+last-review: '2026-12-07'
+mastery: perfect
 meaning: 使中断； 扰乱 (vt.)
 phonetic: /dɪs'rʌpt/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6
