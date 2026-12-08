@@ -1,14 +1,14 @@
 ---
 answer: 糟透了的， 极不合意的
-due: '2026-07-10'
-ease: 2.5
+due: '2026-12-12'
+ease: 2.65
 example: ''
-interval: 1
-last-review: ''
-mastery: new
+interval: 4
+last-review: '2026-12-08'
+mastery: perfect
 meaning: 糟透了的， 极不合意的； 极端的， 极其大的； 可怕的 (adj.)
 phonetic: /'drɛdfəl/
-reviews: 0
+reviews: 1
 tags:
 - 英语
 - CET6

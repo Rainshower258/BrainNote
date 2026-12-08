@@ -3303,5 +3303,130 @@
     "sentence_en": "The government will dole out emergency food to the flood victims.",
     "sentence_zh": "政府将向洪水灾民发放应急食品。",
     "source": "deepseek"
+  },
+  "efficiency": {
+    "sentence_en": "The new system can greatly improve the efficiency of our daily work.",
+    "sentence_zh": "新系统能大大提高我们日常工作的效率。",
+    "source": "deepseek"
+  },
+  "dwarf": {
+    "sentence_en": "The small old house looks like a dwarf beside the huge new office building.",
+    "sentence_zh": "那座矮小的老房子在巨大的新办公楼旁边看起来像个侏儒。",
+    "source": "deepseek"
+  },
+  "ego": {
+    "sentence_en": "His ego was deeply hurt when his colleagues ignored his suggestion at the meeting.",
+    "sentence_zh": "当同事们在会上忽视他的建议时，他的自尊心受到了深深的伤害。",
+    "source": "deepseek"
+  },
+  "economical": {
+    "sentence_en": "Buying a season ticket is more economical than paying for each trip separately.",
+    "sentence_zh": "购买季票比每次单独付费更经济实惠。",
+    "source": "deepseek"
+  },
+  "dub": {
+    "sentence_en": "The media often dub the young singer the next queen of pop.",
+    "sentence_zh": "媒体常把这位年轻歌手称为下一个流行乐女王。",
+    "source": "deepseek"
+  },
+  "eclipse": {
+    "sentence_en": "The new singer's talent may eclipse all the other performers.",
+    "sentence_zh": "这位新歌手的才华可能会使所有其他表演者黯然失色。",
+    "source": "deepseek"
+  },
+  "effective": {
+    "sentence_en": "This new teaching method proves to be very effective in improving students' reading skills.",
+    "sentence_zh": "这种新的教学方法在提高学生阅读能力方面被证明非常有效。",
+    "source": "deepseek"
+  },
+  "eagle": {
+    "sentence_en": "The eagle spread its wings and rose slowly above the quiet mountain valley.",
+    "sentence_zh": "那只鹰展开双翅，缓缓升上寂静的山谷上空。",
+    "source": "deepseek"
+  },
+  "elapse": {
+    "sentence_en": "We must not let too much time elapse before we make the final decision.",
+    "sentence_zh": "我们绝不能让太多时间流逝后才做出最终决定。",
+    "source": "deepseek"
+  },
+  "dwell": {
+    "sentence_en": "Many people choose to dwell in cities because of better job opportunities.",
+    "sentence_zh": "许多人因为更好的工作机会而选择居住在城市。",
+    "source": "deepseek"
+  },
+  "dutiful": {
+    "sentence_en": "As a dutiful son, he visits his parents every weekend and helps them with the housework.",
+    "sentence_zh": "作为一个尽责孝顺的儿子，他每个周末都去看望父母，并帮他们做家务。",
+    "source": "deepseek"
+  },
+  "dynamic": {
+    "sentence_en": "The city has a dynamic economy that attracts many young people from different places.",
+    "sentence_zh": "这座城市拥有充满活力的经济，吸引了许多来自不同地方的年轻人。",
+    "source": "deepseek"
+  },
+  "Easter": {
+    "sentence_en": "Many families in Western countries get together to celebrate Easter with a special meal each spring.",
+    "sentence_zh": "西方国家的许多家庭每年春天都会聚在一起，用一顿特别的饭菜来庆祝复活节。",
+    "source": "deepseek"
+  },
+  "economic": {
+    "sentence_en": "The government is trying to improve the economic situation of rural areas.",
+    "sentence_zh": "政府正努力改善农村地区的经济状况。",
+    "source": "deepseek"
+  },
+  "dubious": {
+    "sentence_en": "Many people remain dubious about the new policy announced by the government last week.",
+    "sentence_zh": "许多人对政府上周宣布的新政策仍持怀疑态度。",
+    "source": "deepseek"
+  },
+  "educational": {
+    "sentence_en": "The government has increased spending on educational programs for children in rural areas.",
+    "sentence_zh": "政府增加了对农村地区儿童教育项目的投入。",
+    "source": "deepseek"
+  },
+  "elaborate": {
+    "sentence_en": "The elaborate design of the new library impressed every visitor who came to the opening ceremony.",
+    "sentence_zh": "新图书馆精心的设计给每一位来参加开幕式的参观者留下了深刻印象。",
+    "source": "deepseek"
+  },
+  "efficient": {
+    "sentence_en": "A more efficient use of energy can greatly reduce our daily costs and protect the environment.",
+    "sentence_zh": "更高效地利用能源可以大大降低我们的日常开支并保护环境。",
+    "source": "deepseek"
+  },
+  "dual": {
+    "sentence_en": "The new policy serves a dual purpose: protecting the environment and saving money.",
+    "sentence_zh": "这项新政策具有双重目的：保护环境和节省开支。",
+    "source": "deepseek"
+  },
+  "economy": {
+    "sentence_en": "A strong economy can create more jobs and improve people's living standards.",
+    "sentence_zh": "强劲的经济能够创造更多就业机会并提高人们的生活水平。",
+    "source": "deepseek"
+  },
+  "eccentric": {
+    "sentence_en": "The old man is known for his eccentric habits, such as collecting broken clocks.",
+    "sentence_zh": "这位老人以其古怪的习惯而闻名，比如收集坏掉的钟。",
+    "source": "deepseek"
+  },
+  "ecology": {
+    "sentence_en": "We must protect the ecology of the forest before it is too late.",
+    "sentence_zh": "我们必须在为时已晚之前保护森林的生态。",
+    "source": "deepseek"
+  },
+  "edible": {
+    "sentence_en": "Not all wild mushrooms are edible, so you should never pick and eat them without expert guidance.",
+    "sentence_zh": "并非所有野生蘑菇都可食用，因此在没有专家指导的情况下你绝不应该采摘食用。",
+    "source": "deepseek"
+  },
+  "duplicate": {
+    "sentence_en": "Please duplicate this document and give one copy to each member of the team.",
+    "sentence_zh": "请复印这份文件，并给团队每位成员一份。",
+    "source": "deepseek"
+  },
+  "eject": {
+    "sentence_en": "Press this button to eject the disc from the drive.",
+    "sentence_zh": "按下这个按钮，把光盘从光驱里弹出来。",
+    "source": "manual"
   }
 }
